@@ -1,28 +1,6 @@
 {
- "updated": "2026-12-09T20:05:46",
+ "updated": "2026-12-10T04:36:42",
  "events": {
-  "280349": {
-   "id": "280349",
-   "film": "Duna: Část druhá",
-   "filmLink": "https://www.cinemacity.cz/films/duna-cast-druha/6377s2r2",
-   "cinema": "Praha Flora, OC FLORA",
-   "cinemaId": "1052",
-   "datetime": "2026-12-09T20:20:00",
-   "auditorium": "IMAX VOLVO",
-   "attrs": [
-    "12-plus",
-    "2d",
-    "action",
-    "adventure",
-    "drama",
-    "first-subbed-lang-cs",
-    "imax",
-    "sci-fi",
-    "subbed"
-   ],
-   "booking": "https://tickets.cinemacity.cz/order/280349",
-   "soldOut": false
-  },
   "248952": {
    "id": "248952",
    "film": "Duna: část třetí",
